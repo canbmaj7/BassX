@@ -1,0 +1,7 @@
+{
+  "version": "0.0.1",
+  "page": "https://github.com/canbmaj7/BassX/releases/tag/v0.0.1",
+  "macPkg": "https://github.com/canbmaj7/BassX/releases/download/v0.0.1/BassX-macos.pkg",
+  "winExe": "https://github.com/canbmaj7/BassX/releases/download/v0.0.1/BassX-windows.exe",
+  "linuxZip": "https://github.com/canbmaj7/BassX/releases/download/v0.0.1/BassX-linux.zip"
+}
