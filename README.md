@@ -22,7 +22,7 @@ DAW çalınca BassX onun temposuna uyar; BeatX ile aynı tarzda birlikte iyi otu
 
 ## İndir
 
-**[Releases](../../releases)** sayfasındaki en yeni sürüm.
+**[Releases](../../releases)** sayfasındaki en yeni sürüm (şimdilik deneme sürümü).
 
 | Sistem | Dosya |
 |---|---|
